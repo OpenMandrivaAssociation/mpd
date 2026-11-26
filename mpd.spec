@@ -14,7 +14,7 @@
 
 Summary:		The Music Player Daemon
 Name:		mpd
-Version:		0.24.18
+Version:		0.25
 Release:		1
 License:		GPLv2+
 Group:		Sound
