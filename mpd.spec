@@ -14,9 +14,9 @@
 
 Summary:		The Music Player Daemon
 Name:		mpd
-Version:		0.25
+Version:		0.25.1
 Release:		1
-License:		GPLv2+
+License:		GPL-2.0-or-later
 Group:		Sound
 Url:		https://www.musicpd.org/
 Source0:	https://www.musicpd.org/download/mpd/%{majorver}/%{name}-%{version}.tar.xz
@@ -114,6 +114,7 @@ BuildRequires:		pkgconfig(wildmidi)
 BuildRequires:		pkgconfig(yajl) >= 2.0
 BuildRequires:		pkgconfig(zlib)
 BuildRequires:		pkgconfig(zziplib) >= 0.13
+# Not provided yet: psgplay - vgmstream - tinyalsa
 Requires(pre,preun):		systemd
 Requires(pre,post):	rpm-helper
 Requires(preun,postun):	rpm-helper
@@ -218,7 +219,6 @@ fi
 			-Dlibmpdclient=enabled \
 			-Dmad=enabled \
 			-Dmikmod=enabled \
-			-Dmms=enabled \
 			-Dmodplug=enabled \
 			-Dmpcdec=disabled \
 			-Dmpg123=enabled \
@@ -226,6 +226,7 @@ fi
 			-Dopenal=enabled \
 			-Dopenmpt=disabled \
 			-Dopus=enabled \
+			-Dpsgplay=disabled \
 			-Dpulse=enabled \
 			-Drecorder=true \
 			-Dshine=disabled \
@@ -238,10 +239,12 @@ fi
 			-Dsndio=enabled \
 			-Dsolaris_output=disabled \
 			-Dsqlite=enabled \
+			-Dtinyalsa=disabled \
 			-Dtremor=disabled \
 			-Dtwolame=enabled \
 			-Dudisks=enabled \
 			-Dupnp=auto \
+			-Dvgmstream=disabled \
 			-Dvorbis=enabled \
 			-Dvorbisenc=enabled \
 			-Dwave_encoder=true \
